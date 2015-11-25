@@ -3,3 +3,4 @@
  * [Geo-DTN路由算法测试](https://github.com/xyongcn/geo-dtn/wiki/GeoDTN%E7%9A%84%E8%B7%AF%E7%94%B1%E7%AE%97%E6%B3%95%E6%B5%8B%E8%AF%95)
  * [Geo-dtn的编码问题](https://github.com/xyongcn/geo-dtn/wiki/Geo-dtn%E7%9A%84%E7%BC%96%E7%A0%81%E9%97%AE%E9%A2%98)
  * [有待后续实现的功能](https://github.com/xyongcn/geo-dtn/wiki/%E6%9C%89%E5%BE%85%E5%90%8E%E7%BB%AD%E5%AE%9E%E7%8E%B0%E9%83%A8%E5%88%86)
+ * [geoDTN实验步骤以及注意事项](https://github.com/xyongcn/geo-dtn/wiki/geoDTN%E5%AE%9E%E9%AA%8C%E7%9A%84%E6%AD%A5%E9%AA%A4%E4%BB%A5%E5%8F%8A%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
